@@ -1,0 +1,6 @@
+@MetroFibreAssessmentAPI_HostAddress = http://localhost:5034
+
+GET {{MetroFibreAssessmentAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
