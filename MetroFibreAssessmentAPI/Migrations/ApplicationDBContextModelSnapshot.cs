@@ -191,7 +191,7 @@ namespace MetroFibreAssessmentAPI.Migrations
                         new
                         {
                             Id = 7,
-                            IngredientName = "Douhg",
+                            IngredientName = "Dough",
                             IngredientQTY = 2,
                             RecipesId = 2
                         },
@@ -205,7 +205,7 @@ namespace MetroFibreAssessmentAPI.Migrations
                         new
                         {
                             Id = 9,
-                            IngredientName = "Douhg",
+                            IngredientName = "Dough",
                             IngredientQTY = 1,
                             RecipesId = 6
                         },
@@ -233,7 +233,7 @@ namespace MetroFibreAssessmentAPI.Migrations
                         new
                         {
                             Id = 13,
-                            IngredientName = "Douhg",
+                            IngredientName = "Dough",
                             IngredientQTY = 2,
                             RecipesId = 3
                         },
@@ -296,7 +296,7 @@ namespace MetroFibreAssessmentAPI.Migrations
                         new
                         {
                             Id = 22,
-                            IngredientName = "Douhg",
+                            IngredientName = "Dough",
                             IngredientQTY = 3,
                             RecipesId = 5
                         });
